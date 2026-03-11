@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "chrome-devtools": {
+      "command": "npx",
+      "args": ["-y", "chrome-devtools-mcp@latest", "--autoConnect"],
+      "env": {
+        "PATH": "/Users/qiaoshi/.nvm/versions/node/v22.15.0/bin:/usr/local/bin:/usr/bin:/bin"
+      },
+      "disabled": false,
+      "autoApprove": [
+        "list_pages",
+        "navigate_page",
+        "take_snapshot",
+        "evaluate_script",
+        "click",
+        "new_page",
+        "close_page",
+        "select_page",
+        "take_screenshot",
+        "wait_for",
+        "type_text",
+        "press_key",
+        "fill",
+        "upload_file"
+      ]
+    }
+  }
+}
